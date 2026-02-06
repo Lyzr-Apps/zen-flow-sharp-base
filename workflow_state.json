@@ -1,0 +1,129 @@
+{
+  "workflow_id": "agricultural_intelligence_platform",
+  "workflow_name": "Agricultural Intelligence Platform",
+  "created_at": "2026-02-06T00:00:00Z",
+  "agents": {
+    "image_analysis_orchestrator": {
+      "agent_id": "69860f556d9525f7385e0a2f",
+      "name": "Image Analysis Orchestrator",
+      "type": "manager",
+      "managed_agents": [
+        "69860f19812c228b6df027c9",
+        "69860f384960d911281c76d9"
+      ],
+      "trigger": "Scan Plant button on Scanner screen",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.3
+    },
+    "plant_detection_agent": {
+      "agent_id": "69860f19812c228b6df027c9",
+      "name": "Plant Detection Agent",
+      "type": "sub_agent",
+      "manager": "69860f556d9525f7385e0a2f",
+      "trigger": "Auto (via Manager)",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.2
+    },
+    "outbreak_monitor_agent": {
+      "agent_id": "69860f384960d911281c76d9",
+      "name": "Outbreak Monitor Agent",
+      "type": "sub_agent",
+      "manager": "69860f556d9525f7385e0a2f",
+      "trigger": "Auto (via Manager)",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.2
+    },
+    "land_area_calculator_agent": {
+      "agent_id": "69860f6c6b2d95a23ea2fdf5",
+      "name": "Land Area Calculator Agent",
+      "type": "independent",
+      "trigger": "Calculate Area after 4 corners captured on Carbon Credits screen",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.1
+    },
+    "green_cover_analysis_agent": {
+      "agent_id": "69860f8ee95373bbff98d594",
+      "name": "Green Cover Analysis Agent",
+      "type": "independent",
+      "trigger": "Analyze Green Cover after image upload on Carbon Credits screen",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.2
+    },
+    "crop_advisor_agent": {
+      "agent_id": "69860fb0174878664fcfeff3",
+      "name": "Crop Advisor Agent",
+      "type": "independent",
+      "trigger": "Get Recommendations on Recommendations screen",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.4
+    },
+    "market_intelligence_agent": {
+      "agent_id": "69860fd6839e74ec863ebd2a",
+      "name": "Market Intelligence Agent",
+      "type": "independent",
+      "trigger": "Find Markets on Market screen",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.3
+    },
+    "voice_processing_agent": {
+      "agent_id": "69860ffbb659262a2205ba20",
+      "name": "Voice Processing Agent",
+      "type": "independent",
+      "trigger": "Voice input button on any screen",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.3
+    }
+  },
+  "custom_integrations": {
+    "yolo_resnet_model": {
+      "description": "Custom computer vision model for plant detection and green cover analysis",
+      "used_by": ["plant_detection_agent", "green_cover_analysis_agent"]
+    },
+    "custom_graph_db": {
+      "description": "Custom Graph Database for farmer relationships, crop patterns, market prices, image storage",
+      "used_by": ["all_agents"]
+    },
+    "gps_geolocation": {
+      "description": "GPS/Geolocation API for land corner mapping and distance calculations",
+      "used_by": ["land_area_calculator_agent", "market_intelligence_agent"]
+    },
+    "weather_api": {
+      "description": "Weather API for farming recommendations and seasonal advice",
+      "used_by": ["crop_advisor_agent"]
+    },
+    "speech_services": {
+      "description": "Speech-to-Text and Text-to-Speech for voice processing in regional languages",
+      "used_by": ["voice_processing_agent"]
+    },
+    "pdf_generation": {
+      "description": "PDF Generation for carbon credit certificates",
+      "used_by": ["green_cover_analysis_agent"]
+    }
+  },
+  "response_schemas": {
+    "plant_detection_agent": "response_schemas/plant_detection_agent_response.json",
+    "outbreak_monitor_agent": "response_schemas/outbreak_monitor_agent_response.json",
+    "image_analysis_orchestrator": "response_schemas/image_analysis_orchestrator_response.json",
+    "land_area_calculator_agent": "response_schemas/land_area_calculator_agent_response.json",
+    "green_cover_analysis_agent": "response_schemas/green_cover_analysis_agent_response.json",
+    "crop_advisor_agent": "response_schemas/crop_advisor_agent_response.json",
+    "market_intelligence_agent": "response_schemas/market_intelligence_agent_response.json",
+    "voice_processing_agent": "response_schemas/voice_processing_agent_response.json"
+  },
+  "workflow_summary": {
+    "total_agents": 8,
+    "manager_agents": 1,
+    "sub_agents": 2,
+    "independent_agents": 5,
+    "primary_model": "gemini-2.5-pro",
+    "primary_provider": "Google"
+  }
+}

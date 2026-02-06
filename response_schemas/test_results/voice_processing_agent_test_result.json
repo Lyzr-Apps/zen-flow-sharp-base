@@ -1,0 +1,32 @@
+{
+  "agent_name": "Voice Processing Agent",
+  "agent_id": "69860ffbb659262a2205ba20",
+  "test_message": "\u092e\u0941\u091d\u0947 \u0905\u092a\u0928\u0940 \u092b\u0938\u0932 \u0915\u0947 \u0932\u093f\u090f \u0938\u092c\u0938\u0947 \u0905\u091a\u094d\u091b\u093e \u092c\u093e\u091c\u093e\u0930 \u092c\u0924\u093e\u0913 (Tell me the best market for my crop)",
+  "expected_purpose": "Handles speech-to-text conversion, routes queries to appropriate agents, converts responses to speech",
+  "timestamp": "2026-02-06T16:04:08.295214",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "original_query": "\u092e\u0941\u091d\u0947 \u0905\u092a\u0928\u0940 \u092b\u0938\u0932 \u0915\u0947 \u0932\u093f\u090f \u0938\u092c\u0938\u0947 \u0905\u091a\u094d\u091b\u093e \u092c\u093e\u091c\u093e\u0930 \u092c\u0924\u093e\u0913",
+      "detected_language": "hi",
+      "intent": "market_info",
+      "routed_to_agent": "Market Intelligence Agent",
+      "agent_response": {
+        "best_market": "\u0915\u0943\u0937\u093f \u092e\u0902\u0921\u0940 XYZ",
+        "average_price": "2000 \u0930\u0941. \u092a\u094d\u0930\u0924\u093f \u0915\u094d\u0935\u093f\u0902\u091f\u0932"
+      },
+      "conversational_response": "\u0906\u092a\u0915\u0940 \u092b\u0938\u0932 \u0915\u0947 \u0932\u093f\u090f \u0938\u092c\u0938\u0947 \u0905\u091a\u094d\u091b\u093e \u092c\u093e\u091c\u093e\u0930 \u0915\u0943\u0937\u093f \u092e\u0902\u0921\u0940 XYZ \u0939\u0948, \u091c\u0939\u093e\u0901 \u0914\u0938\u0924\u0928 2000 \u0930\u0941\u092a\u092f\u0947 \u092a\u094d\u0930\u0924\u093f \u0915\u094d\u0935\u093f\u0902\u091f\u0932 \u092e\u0942\u0932\u094d\u092f \u092e\u093f\u0932\u0924\u093e \u0939\u0948\u0964",
+      "audio_response_url": "http://example.com/audio/market_info_hi.mp3",
+      "audio_duration_seconds": 10,
+      "processing_timestamp": "2023-10-05T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Voice Processing Agent",
+      "timestamp": "2023-10-05T12:00:00Z",
+      "language": "hi"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"original_query\": \"\u092e\u0941\u091d\u0947 \u0905\u092a\u0928\u0940 \u092b\u0938\u0932 \u0915\u0947 \u0932\u093f\u090f \u0938\u092c\u0938\u0947 \u0905\u091a\u094d\u091b\u093e \u092c\u093e\u091c\u093e\u0930 \u092c\u0924\u093e\u0913\",\n    \"detected_language\": \"hi\",\n    \"intent\": \"market_info\",\n    \"routed_to_agent\": \"Market Intelligence Agent\",\n    \"agent_response\": {\n      \"best_market\": \"\u0915\u0943\u0937\u093f \u092e\u0902\u0921\u0940 XYZ\",\n      \"average_price\": \"2000 \u0930\u0941. \u092a\u094d\u0930\u0924\u093f \u0915\u094d\u0935\u093f\u0902\u091f\u0932\"\n    },\n    \"conversational_response\": \"\u0906\u092a\u0915\u0940 \u092b\u0938\u0932 \u0915\u0947 \u0932\u093f\u090f \u0938\u092c\u0938\u0947 \u0905\u091a\u094d\u091b\u093e \u092c\u093e\u091c\u093e\u0930 \u0915\u0943\u0937\u093f \u092e\u0902\u0921\u0940 XYZ \u0939\u0948, \u091c\u0939\u093e\u0901 \u0914\u0938\u0924\u0928 2000 \u0930\u0941\u092a\u092f\u0947 \u092a\u094d\u0930\u0924\u093f \u0915\u094d\u0935\u093f\u0902\u091f\u0932 \u092e\u0942\u0932\u094d\u092f \u092e\u093f\u0932\u0924\u093e \u0939\u0948\u0964\",\n    \"audio_response_url\": \"http://example.com/audio/market_info_hi.mp3\",\n    \"audio_duration_seconds\": 10,\n    \"processing_timestamp\": \"2023-10-05T12:00:00Z\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Voice Processing Agent\",\n    \"timestamp\": \"2023-10-05T12:00:00Z\",\n    \"language\": \"hi\"\n  }\n}"
+}

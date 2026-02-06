@@ -1,0 +1,49 @@
+{
+  "agent_name": "Land Area Calculator Agent",
+  "agent_id": "69860f6c6b2d95a23ea2fdf5",
+  "test_message": "Calculate land area from corners: Corner1(28.6139,77.2090), Corner2(28.6145,77.2090), Corner3(28.6145,77.2100), Corner4(28.6139,77.2100)",
+  "expected_purpose": "Receives 4 GPS corner coordinates, calculates polygon area using Shoelace formula, converts to hectares",
+  "timestamp": "2026-02-06T16:02:50.670246",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "area_square_meters": "9.6",
+      "area_hectares": "0.00096",
+      "perimeter_meters": "100.0",
+      "coordinates": [
+        {
+          "corner": 1,
+          "latitude": 28.6139,
+          "longitude": 77.209
+        },
+        {
+          "corner": 2,
+          "latitude": 28.6145,
+          "longitude": 77.209
+        },
+        {
+          "corner": 3,
+          "latitude": 28.6145,
+          "longitude": 77.21
+        },
+        {
+          "corner": 4,
+          "latitude": 28.6139,
+          "longitude": 77.21
+        }
+      ],
+      "measurement_accuracy": "high",
+      "validation_passed": true,
+      "land_id": "land_12345",
+      "calculation_timestamp": "2023-10-02T10:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Land Area Calculator Agent",
+      "timestamp": "2023-10-02T10:00:00Z",
+      "formula_used": "Shoelace"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"area_square_meters\": \"9.6\",\n    \"area_hectares\": \"0.00096\",\n    \"perimeter_meters\": \"100.0\",\n    \"coordinates\": [\n      {\n        \"corner\": 1,\n        \"latitude\": 28.6139,\n        \"longitude\": 77.2090\n      },\n      {\n        \"corner\": 2,\n        \"latitude\": 28.6145,\n        \"longitude\": 77.2090\n      },\n      {\n        \"corner\": 3,\n        \"latitude\": 28.6145,\n        \"longitude\": 77.2100\n      },\n      {\n        \"corner\": 4,\n        \"latitude\": 28.6139,\n        \"longitude\": 77.2100\n      }\n    ],\n    \"measurement_accuracy\": \"high\",\n    \"validation_passed\": true,\n    \"land_id\": \"land_12345\",\n    \"calculation_timestamp\": \"2023-10-02T10:00:00Z\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Land Area Calculator Agent\",\n    \"timestamp\": \"2023-10-02T10:00:00Z\",\n    \"formula_used\": \"Shoelace\"\n  }\n}"
+}

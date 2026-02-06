@@ -1,0 +1,77 @@
+{
+  "agent_name": "Green Cover Analysis Agent",
+  "agent_id": "69860f8ee95373bbff98d594",
+  "agent_purpose": "green_cover_analysis",
+  "description": "Analyzes vegetation density and calculates carbon credit eligibility from farm images",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "green_cover_percentage": "number",
+      "vegetation_density": "string",
+      "land_area_hectares": "number",
+      "carbon_credits_eligible": "boolean",
+      "estimated_credits_tons_co2_per_year": "number",
+      "certificate_generated": "boolean",
+      "certificate_id": "string",
+      "recommendations": [
+        "string"
+      ],
+      "analysis_timestamp": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "model_used": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "green_cover_percentage": 75,
+      "vegetation_density": "dense",
+      "land_area_hectares": 2.5,
+      "carbon_credits_eligible": true,
+      "estimated_credits_tons_co2_per_year": 18.75,
+      "certificate_generated": true,
+      "certificate_id": "CC-123456",
+      "recommendations": [
+        "Implement cover crops to further enhance soil health",
+        "Incorporate agroforestry practices",
+        "Increase diversity of plant species"
+      ],
+      "analysis_timestamp": "2023-10-05T10:30:00Z"
+    },
+    "metadata": {
+      "agent_name": "Green Cover Analysis Agent",
+      "timestamp": "2023-10-05T10:30:00Z",
+      "model_used": "ResNet"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T16:03:06.563683",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "green_cover_percentage": 75,
+      "vegetation_density": "dense",
+      "land_area_hectares": 2.5,
+      "carbon_credits_eligible": true,
+      "estimated_credits_tons_co2_per_year": 18.75,
+      "certificate_generated": true,
+      "certificate_id": "CC-123456",
+      "recommendations": [
+        "Implement cover crops to further enhance soil health",
+        "Incorporate agroforestry practices",
+        "Increase diversity of plant species"
+      ],
+      "analysis_timestamp": "2023-10-05T10:30:00Z"
+    },
+    "metadata": {
+      "agent_name": "Green Cover Analysis Agent",
+      "timestamp": "2023-10-05T10:30:00Z",
+      "model_used": "ResNet"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,19 @@
+{
+  "agent_name": "Plant Detection Agent",
+  "agent_id": "69860f19812c228b6df027c9",
+  "test_message": "Analyze plant image: purple flowers, thorny stems, height 2 feet, found in wheat field GPS: 28.6139\u00b0 N, 77.2090\u00b0 E",
+  "expected_purpose": "Processes images through YOLO/ResNet model, identifies plant species, returns detection confidence",
+  "timestamp": "2026-02-06T16:02:21.182999",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {},
+    "metadata": {
+      "agent_name": "Plant Detection Agent",
+      "timestamp": "2023-10-04T12:00:00Z",
+      "model_used": "YOLO/ResNet"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {},\n  \"metadata\": {\n    \"agent_name\": \"Plant Detection Agent\",\n    \"timestamp\": \"2023-10-04T12:00:00Z\",\n    \"model_used\": \"YOLO/ResNet\"\n  }\n}"
+}

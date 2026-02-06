@@ -1,0 +1,86 @@
+{
+  "agent_name": "Outbreak Monitor Agent",
+  "agent_id": "69860f384960d911281c76d9",
+  "agent_purpose": "outbreak_monitoring",
+  "description": "Analyzes recent detections to identify disease and pest outbreak patterns within geographic radius",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "outbreak_detected": "string",
+      "outbreak_type": "string",
+      "severity_level": "string",
+      "affected_radius_km": "number",
+      "similar_cases_count": "number",
+      "geographic_spread": {
+        "latitude": "number",
+        "longitude": "number",
+        "radius_km": "number"
+      },
+      "recommendations": [
+        "string"
+      ],
+      "alert_timestamp": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "data_source": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "outbreak_detected": "false",
+      "outbreak_type": "none",
+      "severity_level": "low",
+      "affected_radius_km": 10,
+      "similar_cases_count": 0,
+      "geographic_spread": {
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "radius_km": 10
+      },
+      "recommendations": [
+        "Continue monitoring the crop health",
+        "Implement standard agronomic practices",
+        "Remain vigilant for any changes in plant condition"
+      ],
+      "alert_timestamp": "2023-10-10T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Outbreak Monitor Agent",
+      "timestamp": "2023-10-10T12:00:00Z",
+      "data_source": "Custom Graph DB"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T16:02:36.113679",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "outbreak_detected": "false",
+      "outbreak_type": "none",
+      "severity_level": "low",
+      "affected_radius_km": 10,
+      "similar_cases_count": 0,
+      "geographic_spread": {
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "radius_km": 10
+      },
+      "recommendations": [
+        "Continue monitoring the crop health",
+        "Implement standard agronomic practices",
+        "Remain vigilant for any changes in plant condition"
+      ],
+      "alert_timestamp": "2023-10-10T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Outbreak Monitor Agent",
+      "timestamp": "2023-10-10T12:00:00Z",
+      "data_source": "Custom Graph DB"
+    }
+  },
+  "test_passed": true
+}

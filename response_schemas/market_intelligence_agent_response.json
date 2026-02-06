@@ -1,0 +1,197 @@
+{
+  "agent_name": "Market Intelligence Agent",
+  "agent_id": "69860fd6839e74ec863ebd2a",
+  "agent_purpose": "market_intelligence",
+  "description": "Analyzes market prices and ranks markets by profitability considering distance and transportation costs",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "top_markets": [
+        {
+          "market_name": "string",
+          "location": {
+            "latitude": "number",
+            "longitude": "number",
+            "address": "string"
+          },
+          "distance_km": "number",
+          "current_price_per_kg": "number",
+          "estimated_transport_cost": "number",
+          "net_profit_per_kg": "number",
+          "market_demand": "string",
+          "best_selling_days": [
+            "string"
+          ],
+          "market_capacity": "string"
+        }
+      ],
+      "price_trends": {
+        "average_price": "number",
+        "price_range_min": "number",
+        "price_range_max": "number",
+        "trend": "string"
+      },
+      "recommendations": "string",
+      "analysis_timestamp": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "data_source": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "top_markets": [
+        {
+          "market_name": "Delhi Agricultural Market",
+          "location": {
+            "latitude": 28.6448,
+            "longitude": 77.1159,
+            "address": "Azadpur, Delhi, India"
+          },
+          "distance_km": 10,
+          "current_price_per_kg": 22,
+          "estimated_transport_cost": 50,
+          "net_profit_per_kg": 1050,
+          "market_demand": "high",
+          "best_selling_days": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+          ],
+          "market_capacity": "large"
+        },
+        {
+          "market_name": "Ghaziabad Grain Market",
+          "location": {
+            "latitude": 28.6692,
+            "longitude": 77.4538,
+            "address": "Ghaziabad, Uttar Pradesh, India"
+          },
+          "distance_km": 20,
+          "current_price_per_kg": 20,
+          "estimated_transport_cost": 150,
+          "net_profit_per_kg": 750,
+          "market_demand": "medium",
+          "best_selling_days": [
+            "Tuesday",
+            "Thursday"
+          ],
+          "market_capacity": "medium"
+        },
+        {
+          "market_name": "Noida Grain Market",
+          "location": {
+            "latitude": 28.5355,
+            "longitude": 77.391,
+            "address": "Noida, Uttar Pradesh, India"
+          },
+          "distance_km": 25,
+          "current_price_per_kg": 21,
+          "estimated_transport_cost": 200,
+          "net_profit_per_kg": 650,
+          "market_demand": "medium",
+          "best_selling_days": [
+            "Monday",
+            "Saturday"
+          ],
+          "market_capacity": "medium"
+        }
+      ],
+      "price_trends": {
+        "average_price": 21,
+        "price_range_min": 20,
+        "price_range_max": 22,
+        "trend": "stable"
+      },
+      "recommendations": "Consider selling your wheat at Delhi Agricultural Market on a Monday or Wednesday for the highest profitability.",
+      "analysis_timestamp": "2023-10-02T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Market Intelligence Agent",
+      "timestamp": "2023-10-02T12:00:00Z",
+      "data_source": "Custom Graph DB"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T16:03:54.322508",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "top_markets": [
+        {
+          "market_name": "Delhi Agricultural Market",
+          "location": {
+            "latitude": 28.6448,
+            "longitude": 77.1159,
+            "address": "Azadpur, Delhi, India"
+          },
+          "distance_km": 10,
+          "current_price_per_kg": 22,
+          "estimated_transport_cost": 50,
+          "net_profit_per_kg": 1050,
+          "market_demand": "high",
+          "best_selling_days": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+          ],
+          "market_capacity": "large"
+        },
+        {
+          "market_name": "Ghaziabad Grain Market",
+          "location": {
+            "latitude": 28.6692,
+            "longitude": 77.4538,
+            "address": "Ghaziabad, Uttar Pradesh, India"
+          },
+          "distance_km": 20,
+          "current_price_per_kg": 20,
+          "estimated_transport_cost": 150,
+          "net_profit_per_kg": 750,
+          "market_demand": "medium",
+          "best_selling_days": [
+            "Tuesday",
+            "Thursday"
+          ],
+          "market_capacity": "medium"
+        },
+        {
+          "market_name": "Noida Grain Market",
+          "location": {
+            "latitude": 28.5355,
+            "longitude": 77.391,
+            "address": "Noida, Uttar Pradesh, India"
+          },
+          "distance_km": 25,
+          "current_price_per_kg": 21,
+          "estimated_transport_cost": 200,
+          "net_profit_per_kg": 650,
+          "market_demand": "medium",
+          "best_selling_days": [
+            "Monday",
+            "Saturday"
+          ],
+          "market_capacity": "medium"
+        }
+      ],
+      "price_trends": {
+        "average_price": 21,
+        "price_range_min": 20,
+        "price_range_max": 22,
+        "trend": "stable"
+      },
+      "recommendations": "Consider selling your wheat at Delhi Agricultural Market on a Monday or Wednesday for the highest profitability.",
+      "analysis_timestamp": "2023-10-02T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Market Intelligence Agent",
+      "timestamp": "2023-10-02T12:00:00Z",
+      "data_source": "Custom Graph DB"
+    }
+  },
+  "test_passed": true
+}

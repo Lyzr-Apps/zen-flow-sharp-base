@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "image_orchestrator",
+      "type": "Agent",
+      "label": "Image Analysis Orchestrator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "plant_detection",
+      "type": "Agent",
+      "label": "Plant Detection Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "outbreak_monitor",
+      "type": "Agent",
+      "label": "Outbreak Monitor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "land_calculator",
+      "type": "Agent",
+      "label": "Land Area Calculator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "green_cover",
+      "type": "Agent",
+      "label": "Green Cover Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "crop_advisor",
+      "type": "Agent",
+      "label": "Crop Advisor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "market_intelligence",
+      "type": "Agent",
+      "label": "Market Intelligence Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "voice_processing",
+      "type": "Agent",
+      "label": "Voice Processing Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Response Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "image_orchestrator"
+    },
+    {
+      "source": "image_orchestrator",
+      "target": "plant_detection"
+    },
+    {
+      "source": "image_orchestrator",
+      "target": "outbreak_monitor"
+    },
+    {
+      "source": "input_node",
+      "target": "land_calculator"
+    },
+    {
+      "source": "input_node",
+      "target": "green_cover"
+    },
+    {
+      "source": "input_node",
+      "target": "crop_advisor"
+    },
+    {
+      "source": "input_node",
+      "target": "market_intelligence"
+    },
+    {
+      "source": "input_node",
+      "target": "voice_processing"
+    },
+    {
+      "source": "image_orchestrator",
+      "target": "output_node"
+    },
+    {
+      "source": "plant_detection",
+      "target": "output_node"
+    },
+    {
+      "source": "outbreak_monitor",
+      "target": "output_node"
+    },
+    {
+      "source": "land_calculator",
+      "target": "output_node"
+    },
+    {
+      "source": "green_cover",
+      "target": "output_node"
+    },
+    {
+      "source": "crop_advisor",
+      "target": "output_node"
+    },
+    {
+      "source": "market_intelligence",
+      "target": "output_node"
+    },
+    {
+      "source": "voice_processing",
+      "target": "output_node"
+    }
+  ]
+}

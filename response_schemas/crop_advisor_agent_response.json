@@ -1,0 +1,143 @@
+{
+  "agent_name": "Crop Advisor Agent",
+  "agent_id": "69860fb0174878664fcfeff3",
+  "agent_purpose": "crop_recommendation",
+  "description": "Provides evidence-based crop recommendations from similar successful farmer patterns",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "top_recommendations": [
+        {
+          "crop_name": "string",
+          "expected_profit_per_hectare": "number",
+          "success_rate_percentage": "number",
+          "similar_farmers_count": "number",
+          "growing_season": "string",
+          "water_requirements": "string",
+          "market_demand": "string"
+        }
+      ],
+      "farmer_matches": {
+        "total_similar_farmers": "number",
+        "average_farm_size_hectares": "number",
+        "geographic_radius_km": "number"
+      },
+      "seasonal_advice": "string",
+      "risk_factors": [
+        "string"
+      ],
+      "recommendation_timestamp": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "data_source": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "top_recommendations": [
+        {
+          "crop_name": "Wheat",
+          "expected_profit_per_hectare": 6000,
+          "success_rate_percentage": 85,
+          "similar_farmers_count": 50,
+          "growing_season": "Rabi",
+          "water_requirements": "medium",
+          "market_demand": "high"
+        },
+        {
+          "crop_name": "Barley",
+          "expected_profit_per_hectare": 5000,
+          "success_rate_percentage": 75,
+          "similar_farmers_count": 30,
+          "growing_season": "Rabi",
+          "water_requirements": "low",
+          "market_demand": "medium"
+        },
+        {
+          "crop_name": "Mustard",
+          "expected_profit_per_hectare": 4500,
+          "success_rate_percentage": 80,
+          "similar_farmers_count": 40,
+          "growing_season": "Rabi",
+          "water_requirements": "medium",
+          "market_demand": "high"
+        }
+      ],
+      "farmer_matches": {
+        "total_similar_farmers": 120,
+        "average_farm_size_hectares": 1.8,
+        "geographic_radius_km": 40
+      },
+      "seasonal_advice": "The Rabi season in Punjab is favorable for crops that require cooler temperatures, primarily from November to March.",
+      "risk_factors": [
+        "pest outbreaks",
+        "market price fluctuations",
+        "drought conditions"
+      ],
+      "recommendation_timestamp": "2023-10-10T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Crop Advisor Agent",
+      "timestamp": "2023-10-10T12:00:00Z",
+      "data_source": "Custom Graph DB"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T16:03:32.706012",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "top_recommendations": [
+        {
+          "crop_name": "Wheat",
+          "expected_profit_per_hectare": 6000,
+          "success_rate_percentage": 85,
+          "similar_farmers_count": 50,
+          "growing_season": "Rabi",
+          "water_requirements": "medium",
+          "market_demand": "high"
+        },
+        {
+          "crop_name": "Barley",
+          "expected_profit_per_hectare": 5000,
+          "success_rate_percentage": 75,
+          "similar_farmers_count": 30,
+          "growing_season": "Rabi",
+          "water_requirements": "low",
+          "market_demand": "medium"
+        },
+        {
+          "crop_name": "Mustard",
+          "expected_profit_per_hectare": 4500,
+          "success_rate_percentage": 80,
+          "similar_farmers_count": 40,
+          "growing_season": "Rabi",
+          "water_requirements": "medium",
+          "market_demand": "high"
+        }
+      ],
+      "farmer_matches": {
+        "total_similar_farmers": 120,
+        "average_farm_size_hectares": 1.8,
+        "geographic_radius_km": 40
+      },
+      "seasonal_advice": "The Rabi season in Punjab is favorable for crops that require cooler temperatures, primarily from November to March.",
+      "risk_factors": [
+        "pest outbreaks",
+        "market price fluctuations",
+        "drought conditions"
+      ],
+      "recommendation_timestamp": "2023-10-10T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Crop Advisor Agent",
+      "timestamp": "2023-10-10T12:00:00Z",
+      "data_source": "Custom Graph DB"
+    }
+  },
+  "test_passed": true
+}
